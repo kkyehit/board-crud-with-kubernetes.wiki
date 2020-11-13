@@ -93,7 +93,7 @@ public class WebController {
 ### Scriptlet vs jstl
 
 - Scriptlet  
-
+  - Scriptlet은 JSP에서 Java 코드를 실행할 때 사용하는 code block이다.
 ```xml
 <html>
  <body>
