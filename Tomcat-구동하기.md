@@ -17,7 +17,7 @@
 1. `/apache-tomcat-7.0.82/webapps` 폴더에 생성된 war파일 이동
 
 2. Tomcat 기동
-- Linux 서버일 경우는 `/apache-tomcat-7.0.82/startup.sh`를 실행하고 Window 서버일 경우는 `/apache-tomcat-7.0.82/startup.bat`를 실행한다.
+  - Linux 서버일 경우는 `/apache-tomcat-7.0.82/startup.sh`를 실행하고 Window 서버일 경우는 `/apache-tomcat-7.0.82/startup.bat`를 실행한다.
 
 3. `http://localhost:8080/<WarName>` 으로 접속해서 테스트
 
