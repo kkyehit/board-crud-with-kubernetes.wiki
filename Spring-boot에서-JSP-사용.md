@@ -59,19 +59,19 @@
   </dependency>
   ``` 
 
-- jstl (Javaserver Page Standard Tag Library)
-  - HTML 코드 내에 Scriptlet 코드인 **<%= student %>** 를 **${student}** 로, **<%=if %>** 문을 **<c:if>** , **<%=for%>** 문을 **<c:forEach>** 로 대체하여 사용한다.
-  - JSTL은 라이브러리이기 때문에 core를 header에 추가해주어야 한다.
+  > jstl (Javaserver Page Standard Tag Library)
+    - HTML 코드 내에 Scriptlet 코드인 **<%= student %>** 를 **${student}** 로, **<%=if %>** 문을 **<c:if>** , **<%=for%>** 문을 **<c:forEach>** 로 대체하여 사용한다.
+    - JSTL은 라이브러리이기 때문에 core를 header에 추가해주어야 한다.
 
         <% @taglib uri="http://java.sun.com/jstl/core" prefix="c" %>
 
-  - JSP 파일에서 JSTL을 사용하지 않는다면 dependency를 추가하지 않아도 동작한다.
+    - JSP 파일에서 JSTL을 사용하지 않는다면 dependency를 추가하지 않아도 동작한다.
 
-- tomcat-embed-jasper
-  - Jasper는 Tomcat의 JSP 엔진이다.
-  - JSP를 Servlet으로 변환시켜 주는 역할을 한다.
-    - 호출된 JSP파일을 Jasper가 컴파일 후 다시 HTML에 그려주는 역할
-  - `spring-boot-starter-web` 은 `tomcat-embed-jasper` 을 포함하고 있지 않아서 dependency에 따로 추가해야 한다.
+  > tomcat-embed-jasper
+    - Jasper는 Tomcat의 JSP 엔진이다.
+    - JSP를 Servlet으로 변환시켜 주는 역할을 한다.
+      - 호출된 JSP파일을 Jasper가 컴파일 후 다시 HTML에 그려주는 역할
+    - `spring-boot-starter-web` 은 `tomcat-embed-jasper` 을 포함하고 있지 않아서 dependency에 따로 추가해야 한다.
 
 
 ### Controller
