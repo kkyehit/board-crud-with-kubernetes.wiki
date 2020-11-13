@@ -34,6 +34,8 @@
     │  │  
     │  ├─classes
     │  │  │  application.yml	( 작성한 application.yml 내용이다. )
+    │  │  │  banner.txt
+    │  │  │  data.sql
     │  │  │  
     │  │  └─com		(작성한 code들이 .jar 형태로 포함된다.)
     │  │      └─project
