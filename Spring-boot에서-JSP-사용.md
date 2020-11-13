@@ -65,6 +65,7 @@
 
 ### Scriptlet vs jstl
 - Scriptlet  
+
       <html>
        <body>
         <%
@@ -81,6 +82,7 @@
       </html>
 
 - jstl  
+
       <% @taglib uri="http://java.sun.com/jstl/core" prefix="c" %>
       <html>
        <body>
