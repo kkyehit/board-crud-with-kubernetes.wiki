@@ -19,7 +19,7 @@
 - 톰캣에 앱을 올리려면 독립실행형 jar가 아니라 war 형식으로 빌드되어야 한다.
 
 ## **jAR** vs **WAR**
-|| **jAR** | **WAR** |
+|      | **jAR** | **WAR** |
 |------|---|---|
 |실행| **jAR** (Java Runtime Environment) 만으로 실행 가능|`Tomcat`, `Weblogic` 같은 **웹 서버** (WEB) 또는 **웹 컨테이너** (WAS) 필요|
 
