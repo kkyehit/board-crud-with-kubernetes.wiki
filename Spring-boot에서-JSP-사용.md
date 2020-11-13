@@ -12,6 +12,35 @@
 - war packaging을 사용하면 Jetty와 Tomcat에서 작동한다. JSP는 jar 확장자를 사용할 때 지원되지 않는다.
 - error.jsp를 만들어도 error를 handling 하는 default page를 override 하지 않는다. 대신 Custom error pages를 사용해야 한다.
 
+### Directory 구조
+
+      src
+      └─ main
+         └─ resource
+            └─ templates (View: Thymeleaf, Groovy, Velocity 등)
+            └─ static    (정적 컨텐츠 : html, css, js, image 등)
+
+> tmplates에 jsp를 추가하여도 작동하지 않는다.
+
+
+      src
+      └─ main
+         └─ webapp
+            └─ WEB-INF
+               └─ views (또는 jsp)
+
+> views (또는 jsp)에 jsp 파일을 위치시킨다. ( WEB-INF폴더는 보안상 jsp 위치를 URL로 직접 접근할 수 없도록 한다.)
+
+### application.yml
+
+    spring:
+      mvc:
+        view:
+          prefix: "/WEB-INF/view/"
+          suffix: ".jsp"
+
+
+
 
 ##### ref.
 [갓대희의 작은공간](https://goddaehee.tistory.com/204)
