@@ -23,7 +23,12 @@
 |---|---|---|
 |실행| **JRE** (Java Runtime Environment) 만으로 실행 가능|`Tomcat`, `Weblogic` 같은 **웹 서버** (WEB) 또는 **웹 컨테이너** (WAS) 필요|
 |목적| Library나 일반 Application 배포 | Web Application 배포 목적|
-|구조| └─board-0.0.1-SNAPSHOT
+|구조|[Jar 파일 구조](#### Jar 파일 구조)| War 파일 구조 | 
+
+#### Jar 파일 구조
+
+```
+└─board-0.0.1-SNAPSHOT
     ├─BOOT-INF
     │  │  classpath.idx
     │  │  
@@ -52,7 +57,41 @@
         └─springframework 
             └─boot			 (Spring Boot와 관련된 class들과 jar파일이 포함된다.)
                 └─loader | Web Application 배포 목적|
+```
 
+#### War 파일 구조
+
+```
+└─board-0.0.1-SNAPSHOT
+    ├─BOOT-INF
+    │  │  classpath.idx
+    │  │  
+    │  ├─classes
+    │  │  │  application.yml	( 작성한 application.yml 내용이다. )
+    │  │  │  
+    │  │  └─com		(작성한 code들이 .jar 형태로 포함된다.)
+    │  │      └─project
+    │  │          └─board
+    │  │              ├─config
+    │  │              ├─controller
+    │  │              ├─model
+    │  │              ├─repository
+    │  │              └─service
+    │  └─lib			(POM.xml의 dependency에 작성한 Library가 포함된다.)
+    ├─META-INF
+    │  │  MANIFEST.MF
+    │  │  
+    │  └─maven
+    │      └─com.project.board
+    │          └─board
+    │                  pom.properties	 ( project에 대한 groupId, artifactId, version 정보가 포함된다. )
+    │                  pom.xml		 ( 작성한 pom.xml 내용이다. )
+    │                  
+    └─org
+        └─springframework 
+            └─boot			 (Spring Boot와 관련된 class들과 jar파일이 포함된다.)
+                └─loader | Web Application 배포 목적|
+```
 ***
 ##### ref.
 [war](https://dololak.tistory.com/31)  
