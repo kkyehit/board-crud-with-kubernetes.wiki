@@ -33,11 +33,11 @@
     │  │  classpath.idx
     │  │  
     │  ├─classes
-    │  │  │  application.yml	( 작성한 application.yml 내용이다. )
+    │  │  │  application.yml	( resource 하위 파일들이 포함된다. )
     │  │  │  banner.txt
     │  │  │  data.sql
     │  │  │  
-    │  │  └─com		(작성한 code들이 .jar 형태로 포함된다.)
+    │  │  └─com		        (java 하위 파일이 포함되며 작성한 Code가 .jar 형태로 포함된다.)
     │  │      └─project
     │  │          └─board
     │  │              ├─config
@@ -81,11 +81,11 @@
     │                      
     └─WEB-INF
         ├─classes
-        │  │  application.yml		( 작성한 application.yml 내용이다. )
+        │  │  application.yml		( resource 하위 파일들이 포함된다. )
         │  │  banner.txt
         │  │  data.sql
         │  │  
-        │  └─com			(작성한 code들이 .class 형태로 포함된다.)
+        │  └─com		        (java 하위 파일이 포함되며 작성한 Code가 .class 형태로 포함된다.)
         │      └─project
         │          └─board
         │              ├─config
