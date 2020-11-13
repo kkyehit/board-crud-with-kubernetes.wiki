@@ -1,6 +1,6 @@
 ### Spring 공식 문서 [link](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-developing-web-applications)
 
-#### 7.1.10. Template Engines
+#### 7.1.9. Template Engines
 - Spring MVC는 동적 HTML을 제공할 수 있다.
 - Spring MVC는 Thymeleaf, FreeMarker, JPS등 다양한 Templating 기술을 지원한다.
 - Spring boot는 FreeMarker, Groovy, Thymeleaf, Musache에 대해 자동 구성을 지원한다.
@@ -9,9 +9,8 @@
 
 #### 7.4.5. JSP Limitation
 - 내장된 Servlet Container로 Spring Boot Application을 구동할 때 JSP 지원에 한계가 있다.
-- JSP는 jar 확장자를 사용할 때 지원되지 않는다.
+- war packaging을 사용하면 Jetty와 Tomcat에서 작동한다. JSP는 jar 확장자를 사용할 때 지원되지 않는다.
 - error.jsp를 만들어도 error를 handling 하는 default page를 override 하지 않는다. 대신 Custom error pages를 사용해야 한다.
-- war packaging을 사용하면 Jetty와 Tomcat에서 작동한다. 
 
 
 ##### ref.
