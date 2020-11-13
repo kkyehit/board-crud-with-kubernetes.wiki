@@ -5,7 +5,7 @@
  
 2. 구동
     - `/apache-tomcat-7.0.82/bin/startup.sh` 실행
-    - both `JAVA_HOME`and `JRE_HOME` must been defined to run Tomcat
+    - either `JAVA_HOME`or `JRE_HOME` must been defined to run Tomcat
 
 3. 로그 확인
     - `/apache-tomcat-7.0.82/logs` 경로로 이동 `tail -f catalina.out` 명령어 실행하여 로그 확인
