@@ -20,5 +20,6 @@
 
 ***
 ##### ref.
-[was](https://dololak.tistory.com/31)  
+[war](https://dololak.tistory.com/31)  
+[war 배포](https://zetawiki.com/wiki/%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8_war_%ED%8C%8C%EC%9D%BC%EB%A1%9C_%ED%86%B0%EC%BA%A3%EC%97%90_%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)  
 [jar](https://ko.wikipedia.org/wiki/JAR_(%ED%8C%8C%EC%9D%BC_%ED%8F%AC%EB%A7%B7))  
