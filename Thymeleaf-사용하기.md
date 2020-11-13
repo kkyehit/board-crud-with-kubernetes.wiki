@@ -27,8 +27,7 @@ spring:
     view-names: thymeleaf/* 
     prefix: classpath:/templates/ 
     suffix: .html 
-#thymeleaf를 사용하다 수정 사항이 생길 때 수정을 하면 재시작을 해줘야 한다. 이를 무시하고 브라우저 새로고침시 수정사항 반영을 취해 cache=false 설정(운영시는 true) spring:
-  thymeleaf:
+#thymeleaf를 사용하다 수정 사항이 생길 때 수정을 하면 재시작을 해줘야 한다. 이를 무시하고 브라우저 새로고침시 수정사항 반영을 취해 cache=false 설정(운영시는 true)  
     cache: false 
     check-template-location: true
 ```
