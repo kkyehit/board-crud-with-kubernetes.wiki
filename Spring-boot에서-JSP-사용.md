@@ -45,6 +45,7 @@
 ### dependency
 - Spring boot는 웹 개발을 위해 자주 사용되는 Spring의 Component들과 Tomcat, Jetty등의 Web Application Server를 통합하였다.
 - spring-boot-starter-web dependency는 tomcat이 포함되어 있지만 JSP 엔진을 포함하고 있지 않다.
+
     <dependency>
           <groupId>javax.servlet</groupId>
           <artifactId>jstl</artifactId>
@@ -56,8 +57,8 @@
     </dependency>
 
 - jstl (Javaserver Page Standard Tag Library)
- - HTML 코드 내에 java 코드인 스크립틀릿 **<%= student %>**를 **${student}**로, **<%=if %>**문을 **<c:if>**, **<%=for%>**문을 **<c:forEach>**로 대체하여 사용한다.
- - JSTL은 라이브러리이기 때문에 core를 header에 추가해주어야 한다.
+  - HTML 코드 내에 java 코드인 스크립틀릿 **<%= student %>**를 **${student}**로, **<%=if %>**문을 **<c:if>**, **<%=for%>**문을 **<c:forEach>**로 대체하여 사용한다.
+  - JSTL은 라이브러리이기 때문에 core를 header에 추가해주어야 한다.
 
         <% @taglib uri="http://java.sun.com/jstl/core" prefix="c" %>
 
