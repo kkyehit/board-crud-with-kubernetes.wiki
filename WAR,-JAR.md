@@ -102,6 +102,8 @@
 
 ```
 
+### Jar로 실행하면서 JSP 쓰는 방법
+- `./src/main/webapp/WEB-INF/view/`에 `*.jsp`를 추가한다.
 
 ***
 ##### ref.
