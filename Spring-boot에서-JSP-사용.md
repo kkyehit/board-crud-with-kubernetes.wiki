@@ -88,37 +88,34 @@ public class WebController {
 
 ### Scriptlet vs jstl
 - Scriptlet  
-
-      <html>
-       <body>
-        <%
-          for (int i = 1; i <= 10; i ++) {
-        %>
-            <%= i %><br/>
-        <%
-        }
-        %>
-
-        <%= request.getAttribute("person").getAddress().getCity() %>
-
-       </body>
-      </html>
-
+'''xml
+<html>
+ <body>
+  <%
+   for (int i = 1; i <= 10; i ++) {
+  %>
+  <%= i %><br/>
+  <%
+  }
+  %>
+  <%= request.getAttribute("person").getAddress().getCity() %>
+ </body>
+</html>
+'''
 - jstl  
+'''xml
+<% @taglib uri="http://java.sun.com/jstl/core" prefix="c" %>
+<html>
+  <body>
+   <c:forEach var="i" begin="1" end="10" step="1">
+    <c:out value="${i}"/>
+    <br/>
+   </c:forEach>
 
-      <% @taglib uri="http://java.sun.com/jstl/core" prefix="c" %>
-      <html>
-       <body>
-        <c:forEach var="i" begin="1" end="10" step="1">
-         <c:out value="${i}"/>
-         <br/>
-        </c:forEach>
-
-        ${person.address.city}
-
-       </body>
-      </html>
-
+    ${person.address.city}
+  </body>
+</html>
+'''
      
 
 ##### ref.
