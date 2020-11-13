@@ -87,6 +87,7 @@ public class WebController {
 ```
 
 ### Scriptlet vs jstl
+
 - Scriptlet  
 
 '''xml
@@ -103,6 +104,7 @@ public class WebController {
  </body>
 </html>
 '''
+
 - jstl  
 
 '''xml
