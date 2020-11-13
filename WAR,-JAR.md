@@ -62,11 +62,6 @@
 #### War 파일 구조
 
 ```
-SYSTEM 볼륨에 대한 폴더 경로의 목록입니다.
-볼륨 일련 번호는 2AAE-0D5D입니다.
-C:.
-│  result.txt
-│  
 └─board-0.0.1-SNAPSHOT
     ├─META-INF
     │  │  MANIFEST.MF
