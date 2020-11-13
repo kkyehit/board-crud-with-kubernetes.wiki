@@ -1,16 +1,17 @@
 ### Tomcat 명령어
 
 1. 정지
- - `/apache-tomcat-7.0.82/bin/shutdown.sh` 실행
+    - `/apache-tomcat-7.0.82/bin/shutdown.sh` 실행
  
 2. 구동
- - `/apache-tomcat-7.0.82/bin/startup.sh` 실행
+    - `/apache-tomcat-7.0.82/bin/startup.sh` 실행
+    - must defined both `JAVA_HOME`and `JRE_HOME` to run Tomcat
 
 3. 로그 확인
- - `/apache-tomcat-7.0.82/logs` 경로로 이동 `tail -f catalina.out` 명령어 실행하여 로그 확인
+    - `/apache-tomcat-7.0.82/logs` 경로로 이동 `tail -f catalina.out` 명령어 실행하여 로그 확인
 
 4. 프로세스 구동 확인
- - `ps -ef | grep tomcat` 명령어를 실행하여 확인
+    - `ps -ef | grep tomcat` 명령어를 실행하여 확인
 
 
 ### Tomcat에 .war 파일 배포
