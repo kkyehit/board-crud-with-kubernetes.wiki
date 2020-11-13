@@ -253,6 +253,29 @@
 
 ```
 
+### Dependency
+
+```xml
+<dependency>
+  <groupId>junit</groupId>
+  <artifactId>junit</artifactId>
+  <version>4.7</version>
+  <type>jar</type>
+  <scope>test</scope>
+  <optional>true</optional>
+</dependency>
+```
+> - `groupId`와 `artifactId`는 dependency 라이브러리를 불러들이기 위한 필수 요소이다.  
+  - `version`은 동일한 artifact를 가지는 라이브러리중 어떤 버전을 가져올지 설정하는 항목이다.  
+  - `type`은 라이브러리 유형이고 기본값은 **jar** 이다. ( **ejb-client** , **test-jar** 등 여러 유형이 존재한다.)  
+  - `scope`는 라이브러리가 적용될 범위를 설정하는 항목이다.  
+    - `compile`(defualt) : 모든 class 경로에서 사용할 수 있고 Complie 및 배포시에 사용된다. 또한, 해당 프로젝트에 종속된 다른 프로젝트에도 적용될 수 있다.  
+    - `provided` : JDK 혹은 Container가 Runtime시에만 라이브러리를 사용한다. Complie 및 Test에서만 사용할 수 있으며 배포시에는 빠진다.  
+    - `rumtime` : Complie시 사용되지 않고 실행될 때에만 사용된다. Rumtime과 Test경로에서는 있지만 Compile Class 경로에는 존재하지 않는다.  
+    - `test` : test시에만 사용된다.  
+    - `system` : provided와 유사하나 저장소가 아닌 직접 관리하는 JAR를 추가한다. `system` 범위를 사용하는 경우 dependency 설정에 `systemPath`를 추가해야 한다.  
+  - `optional` : 다른 프로젝트에 의존성을 가진 경우에 사용할지 여부를 선택, 의존성 정보를 다른 프로젝트에게 전달하고 싶지 않다면 `true`로 설정한다.
 
 #### ref
-[출처](https://m.blog.naver.com/PostView.nhn?blogId=duco777&logNo=220909387300&proxyReferer=https:%2F%2Fwww.google.com%2F)
+[출처_pom.xml](https://m.blog.naver.com/PostView.nhn?blogId=duco777&logNo=220909387300&proxyReferer=https:%2F%2Fwww.google.com%2F)  
+[출처_Dependency설명](https://ojava.tistory.com/147)
