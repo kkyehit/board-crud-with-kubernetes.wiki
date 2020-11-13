@@ -124,6 +124,23 @@ public class WebController {
   </body>
 </html>
 ```
+
+### return index.jsp
+```java
+    @RequestMapping(value = "/web", method = RequestMethod.GET)
+    public String index(){
+        return "index";
+    }
+```
+
+```java
+    @RequestMapping(value = "/web", method = RequestMethod.GET)
+    public ModelAndView index(){
+        ModelAndView model = new ModelAndView("index");
+        return model;
+    }
+```
+> 위 method는 .war에서는 index.jsp를 찾아서 리턴해 준다. 하지만 .jar에서는 index.jsp를 찾지 못한다.
      
 ***  
 ##### ref.
