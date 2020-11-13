@@ -22,6 +22,8 @@
 |      | **jAR** | **WAR** |
 |---|---|---|
 |실행| **JRE** (Java Runtime Environment) 만으로 실행 가능|`Tomcat`, `Weblogic` 같은 **웹 서버** (WEB) 또는 **웹 컨테이너** (WAS) 필요|
+|목적| Library나 일반 Application 배포 | Web Application 배포 목적|
+
 
 ***
 ##### ref.
@@ -29,3 +31,4 @@
 [war 배포](https://zetawiki.com/wiki/%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8_war_%ED%8C%8C%EC%9D%BC%EB%A1%9C_%ED%86%B0%EC%BA%A3%EC%97%90_%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)  
 [jar](https://ko.wikipedia.org/wiki/JAR_(%ED%8C%8C%EC%9D%BC_%ED%8F%AC%EB%A7%B7))  
 [jar vs war](https://ifuwanna.tistory.com/224)
+[jar, war 차이 정리](http://itnovice1.blogspot.com/2019/01/jar-war.html)
