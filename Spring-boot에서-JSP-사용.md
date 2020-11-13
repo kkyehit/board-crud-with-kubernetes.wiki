@@ -90,7 +90,7 @@ public class WebController {
 
 - Scriptlet  
 
-'''xml
+```xml
 <html>
  <body>
   <%
@@ -103,11 +103,11 @@ public class WebController {
   <%= request.getAttribute("person").getAddress().getCity() %>
  </body>
 </html>
-'''
+```
 
 - jstl  
 
-'''xml
+```xml
 <% @taglib uri="http://java.sun.com/jstl/core" prefix="c" %>
 <html>
   <body>
@@ -119,7 +119,7 @@ public class WebController {
     ${person.address.city}
   </body>
 </html>
-'''
+```
      
 
 ##### ref.
