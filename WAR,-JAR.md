@@ -20,7 +20,7 @@
 
 ## **jAR** vs **WAR**
 |      | **jAR** | **WAR** |
-|------|---|---|
+|---|---|---|
 |실행| **jAR** (Java Runtime Environment) 만으로 실행 가능|`Tomcat`, `Weblogic` 같은 **웹 서버** (WEB) 또는 **웹 컨테이너** (WAS) 필요|
 
 ***
