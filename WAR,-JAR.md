@@ -31,7 +31,7 @@
 ```
 └─board-0.0.1-SNAPSHOT
     ├─BOOT-INF
-    │  │  classpath.idx
+    │  │  classpath.idx         (POM.xml의 dependency에 작성한 Library목록이 작성되어 있다.)
     │  │  
     │  ├─classes
     │  │  │  application.yml	( resource 하위 파일들이 포함된다. )
