@@ -42,6 +42,17 @@
 >  jsp 페이지를 처리하기 위한 prefix와 suffix를 application.properties에 추가한다.
 
 
+### dependency
+      <dependency>
+            <groupId>javax.servlet</groupId>
+            <artifactId>jstl</artifactId>
+      </dependency>
+
+      <dependency>
+            <groupId>org.apache.tomcat.embed</groupId>
+            <artifactId>tomcat-embed-jasper</artifactId>
+      </dependency>
+
 
 ##### ref.
 [갓대희의 작은공간](https://goddaehee.tistory.com/204)
