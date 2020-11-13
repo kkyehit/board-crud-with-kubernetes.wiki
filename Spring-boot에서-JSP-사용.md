@@ -88,6 +88,7 @@ public class WebController {
 
 ### Scriptlet vs jstl
 - Scriptlet  
+
 '''xml
 <html>
  <body>
@@ -103,6 +104,7 @@ public class WebController {
 </html>
 '''
 - jstl  
+
 '''xml
 <% @taglib uri="http://java.sun.com/jstl/core" prefix="c" %>
 <html>
