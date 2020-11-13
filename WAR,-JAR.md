@@ -16,6 +16,7 @@
 - MANIFEST.MF 파일 안에는, 어떻게 JAR 파일을 이용하는지 기술한 엔트리 정보가 적혀있다. 
   - ex) classpath(Java) 엔트리를 사용하면 해당 JAR 파일과 함께 로드할 다른 JAR 파일들을 지정할 수 있다. 
 - java.util.zip 패키지는 JAR 파일을 읽고 쓰는 Java Class들을 포함하고 있다.
+- 톰캣에 앱을 올리려면 독립실행형 jar가 아니라 war 형식으로 빌드되어야 한다.
 
 
 ***
