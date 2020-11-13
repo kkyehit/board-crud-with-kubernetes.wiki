@@ -1,3 +1,22 @@
+### main code 수정
+
+```java
+@SpringBootApplication
+public class BoardApplication extends SpringBootServletInitializer {
+	@Override
+	protected SpringApplicationBuilder configure(SpringApplicationBuilder builder) {
+		return builder.sources(BoardApplication.class);
+	}
+
+	public static void main(String[] args) {
+		//SpringApplication.run(BoardApplication.class, args);
+		SpringApplication app = new SpringApplication(BoardApplication.class);
+		app.run(args);
+	}
+
+}
+```
+
 ### Tomcat 명령어
 
 1. 정지
