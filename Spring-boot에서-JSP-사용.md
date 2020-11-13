@@ -34,11 +34,13 @@
 
 ### application.yml
 
+```yaml
     spring:
       mvc:
         view:
           prefix: "/WEB-INF/view/"
           suffix: ".jsp"
+```
 
 >  jsp 페이지를 처리하기 위한 prefix와 suffix를 application.properties에 추가한다.
 
