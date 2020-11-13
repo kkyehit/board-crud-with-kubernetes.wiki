@@ -56,28 +56,18 @@
     └─org
         └─springframework 
             └─boot			 (Spring Boot와 관련된 class들과 jar파일이 포함된다.)
-                └─loader | Web Application 배포 목적|
+                └─loader
 ```
 
 #### War 파일 구조
 
 ```
+SYSTEM 볼륨에 대한 폴더 경로의 목록입니다.
+볼륨 일련 번호는 2AAE-0D5D입니다.
+C:.
+│  result.txt
+│  
 └─board-0.0.1-SNAPSHOT
-    ├─BOOT-INF
-    │  │  classpath.idx
-    │  │  
-    │  ├─classes
-    │  │  │  application.yml	( 작성한 application.yml 내용이다. )
-    │  │  │  
-    │  │  └─com		(작성한 code들이 .jar 형태로 포함된다.)
-    │  │      └─project
-    │  │          └─board
-    │  │              ├─config
-    │  │              ├─controller
-    │  │              ├─model
-    │  │              ├─repository
-    │  │              └─service
-    │  └─lib			(POM.xml의 dependency에 작성한 Library가 포함된다.)
     ├─META-INF
     │  │  MANIFEST.MF
     │  │  
@@ -87,10 +77,31 @@
     │                  pom.properties	 ( project에 대한 groupId, artifactId, version 정보가 포함된다. )
     │                  pom.xml		 ( 작성한 pom.xml 내용이다. )
     │                  
-    └─org
-        └─springframework 
-            └─boot			 (Spring Boot와 관련된 class들과 jar파일이 포함된다.)
-                └─loader | Web Application 배포 목적|
+    ├─org
+    │  └─springframework
+    │      └─boot		 (Spring Boot와 관련된 class들과 jar파일이 포함된다.)
+    │          └─loader
+    │                      
+    └─WEB-INF
+        ├─classes
+        │  │  application.yml		( 작성한 application.yml 내용이다. )
+        │  │  banner.txt
+        │  │  data.sql
+        │  │  
+        │  └─com			(작성한 code들이 .class 형태로 포함된다.)
+        │      └─project
+        │          └─board
+        │              ├─config
+        │              ├─controller
+        │              ├─model
+        │              ├─repository
+        │              └─service
+        │                      
+        ├─lib			(POM.xml의 dependency에 작성한 Library가 포함된다.)
+        └─view			(/webapp/WEB-INF/view에 포함된 파일이다.)
+                index.jsp
+                
+
 ```
 ***
 ##### ref.
