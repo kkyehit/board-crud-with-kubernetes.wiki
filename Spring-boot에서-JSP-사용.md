@@ -72,6 +72,20 @@
   - `spring-boot-starter-web` 은 `tomcat-embed-jasper` 을 포함하고 있지 않아서 dependency에 따로 추가해야 한다.
 
 
+### Controller
+```java
+    @Controller
+    @Slf4j
+    public class WebController {
+        @RequestMapping(value = "/web", method = RequestMethod.GET)
+        public ModelAndView index(){
+            /*model and view*/
+            ModelAndView model = new ModelAndView("index");
+            return model;
+        }
+    }
+```
+
 ### Scriptlet vs jstl
 - Scriptlet  
 
