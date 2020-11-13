@@ -74,16 +74,16 @@
 
 ### Controller
 ```java
-    @Controller
-    @Slf4j
-    public class WebController {
-        @RequestMapping(value = "/web", method = RequestMethod.GET)
-        public ModelAndView index(){
-            /*model and view*/
-            ModelAndView model = new ModelAndView("index");
-            return model;
-        }
+@Controller
+@Slf4j
+public class WebController {
+    @RequestMapping(value = "/web", method = RequestMethod.GET)
+    public ModelAndView index(){
+        /*model and view*/
+        ModelAndView model = new ModelAndView("index");
+        return model;
     }
+}
 ```
 
 ### Scriptlet vs jstl
