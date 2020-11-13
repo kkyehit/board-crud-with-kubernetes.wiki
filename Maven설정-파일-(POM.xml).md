@@ -74,10 +74,10 @@
   </pluginRepositories>
 
   <!-- *리포팅 설정*  -->
-  <!--외부 플러그인을 사용하여 코드에 대한 여러가지 검사를 수행할 수 있다.  ex) checkstyle, codeInspection check 등  -->
+  <!--외부 플러그인을 사용하여 코드에 대한 여러가지 검사를 수행할 수 있다.  ex) checkstyle, codeInspection check 등 -->
   <reporting>
     <plugins>
-      // maven-pmd-plugin은 codeInspection을 체크하는 플러그인이다.
+      <!-- maven-pmd-plugin은 codeInspection을 체크하는 플러그인이다. -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-pmd-plugin</artifactId>
@@ -94,8 +94,7 @@
 
 
   <!-- *프로파일 설정* -->
-  <!-- 환경에 따라 세팅을  다르게 할 필요가 있을 때 사용한다. -->
-  <!-- ex) local 환경과 서버 환경에서의 배포 경로를 다르게 하는 경우 -->
+  <!-- 환경에 따라 세팅을  다르게 할 필요가 있을 때 사용한다. ex) local 환경과 서버 환경에서의 배포 경로를 다르게 하는 경우 -->
   <profiles>
     <profile>
       <id>local</id>
@@ -118,7 +117,7 @@
   </profiles>
  
   <!-- *빌드 설정* -->
-  <!-- 빌드시 사용하고자 하는 플러그인 등록, 소스 및 자원의 경로 지정 등을 설정한다.  -->
+  <!-- 빌드시 사용하고자 하는 플러그인 등록, 소스 및 자원의 경로 지정 등을 설정한다.  ->
   <build>
 
     <!-- *플러그인 설정* -->
@@ -244,8 +243,7 @@
     </resources>
 
     <filters>
-      <!-- maven-resources-plugin을 적용하고, 아래의 필터를 적용하면 빌드 시점에 <resource> 중 필터링 true인 것들을-->
-      <!-- 대상으로 ${...} 변수를 찾아 할당하게 된다.-->
+      <!-- maven-resources-plugin을 적용하고, 아래의 필터를 적용하면 빌드 시점에 <resource> 중 필터링 true인 것들을 대상으로 ${...} 변수를 찾아 할당하게 된다.-->
       <filter>src/main/resources-${env}/build.properties</filter>
     </filters>
 
