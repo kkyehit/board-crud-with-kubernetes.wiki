@@ -8,7 +8,17 @@
   3. Tomcat 관리자 페이지에서 Project.war 파일을 등록하여 자동으로 배포
 - 1번은 local에서 테스트를 할 경우에 적합하고 2,3번은 운영 서버로 .war파일만 옮겨 배포하는 경우에 적합하다.
 
+## **JAR**(Java ARchive)
+- 여러 개의 Java Class 파일과, Java Class 들이 이용하는 관련 Resource(텍스트, 그림 등) 및 metadata를 하나의 파일로 모아서 자바 플랫폼에 응용 소프트웨어나 라이브러리를 배포하기 위한 소프트웨어 패키지 파일 포맷 (자바 프로젝트 압축 파일)
+- ZIP 파일 압축 알고리즘을 기반으로 만들어졌다.
+- JAR 파일은 Java Runtime이 효율적으로 애플리케이션을 배치(Deploy)할 수 있는 수단으로 설계되었다.
+- JAR 파일은 META-INF/MANIFEST.MF경로에 위치한 MANIFEST.MF 파일을 선택적으로 포함할 수 있다. 
+- MANIFEST.MF 파일 안에는, 어떻게 JAR 파일을 이용하는지 기술한 엔트리 정보가 적혀있다. 
+  - ex) classpath(Java) 엔트리를 사용하면 해당 JAR 파일과 함께 로드할 다른 JAR 파일들을 지정할 수 있다. 
+- java.util.zip 패키지는 JAR 파일을 읽고 쓰는 Java Class들을 포함하고 있다.
+
 
 ***
 ##### ref.
 [was](https://dololak.tistory.com/31)
+[jar](https://ko.wikipedia.org/wiki/JAR_(%ED%8C%8C%EC%9D%BC_%ED%8F%AC%EB%A7%B7)
