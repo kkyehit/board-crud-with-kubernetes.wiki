@@ -22,7 +22,20 @@
 
 3. `http://localhost:8080/<WarName>` 으로 접속해서 테스트
 
-  
+### Tomcat 구동시 환경변수 설정
+- `/apache-tomcat-9.0.39/bin/catalina.bat` 파일에 `set` 명령어 추가
+
+```
+set "AUTO_DDL=<>"
+set "FILE_API_HOST=<HOST IP>"
+set "FILE_API_PORT=<HOST PORT>"
+set "MYSQL_PORT=<MySql port>"
+set "MYSQL_PW=<MySql password>"
+set "MYSQL_URL=<MySql url>"
+set "MYSQL_USER=<MySql user>"
+```
+
+
 ***
 #### ref.
 [Tomcat 명령어_개발자 밍구](https://mingggu.tistory.com/89)  
