@@ -1,6 +1,17 @@
 ### main code 수정
 
 ```java
+/*수정 전*/
+@SpringBootApplication
+public class BoardApplication {
+	public static void main(String[] args) {
+		SpringApplication.run(BoardApplication.class, args);
+	}
+}
+```
+
+```java
+/*수정 후*/
 @SpringBootApplication
 public class BoardApplication extends SpringBootServletInitializer {
 	@Override
