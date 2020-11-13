@@ -48,15 +48,15 @@
 - spring-boot-starter-web dependency는 tomcat이 포함되어 있지만 JSP 엔진을 포함하고 있지 않다.
 
   ```xml
-<dependency>
-    <groupId>javax.servlet</groupId>
-    <artifactId>jstl</artifactId>
-</dependency>
+  <dependency>
+      <groupId>javax.servlet</groupId>
+      <artifactId>jstl</artifactId>
+  </dependency>
 
-<dependency>
-    <groupId>org.apache.tomcat.embed</groupId>
-    <artifactId>tomcat-embed-jasper</artifactId>
-</dependency>
+  <dependency>
+      <groupId>org.apache.tomcat.embed</groupId>
+      <artifactId>tomcat-embed-jasper</artifactId>
+  </dependency>
   ``` 
 
 - jstl (Javaserver Page Standard Tag Library)
