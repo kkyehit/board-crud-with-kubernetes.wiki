@@ -37,7 +37,7 @@
     │  │  │  banner.txt
     │  │  │  data.sql
     │  │  │  
-    │  │  └─com		        (java 하위 파일이 포함되며 작성한 Code가 .jar 형태로 포함된다.)
+    │  │  └─com		        (java 하위 파일이 포함되며 작성한 Code가 .class 형태로 포함된다.)
     │  │      └─project
     │  │          └─board
     │  │              ├─config
