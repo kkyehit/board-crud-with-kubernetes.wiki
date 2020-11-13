@@ -20,5 +20,6 @@
 
 ***
 ##### ref.
-[was](https://dololak.tistory.com/31)
-[jar](https://ko.wikipedia.org/wiki/JAR_(%ED%8C%8C%EC%9D%BC_%ED%8F%AC%EB%A7%B7)
+[was](https://dololak.tistory.com/31)  
+[jar](https://ko.wikipedia.org/wiki/JAR_(%ED%8C%8C%EC%9D%BC_%ED%8F%AC%EB%A7%B7))  
+[jar 배포](https://dodo1054.tistory.com/42)
