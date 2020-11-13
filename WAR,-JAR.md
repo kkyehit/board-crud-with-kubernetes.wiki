@@ -23,7 +23,7 @@
 |---|---|---|
 |실행| **JRE** (Java Runtime Environment) 만으로 실행 가능|`Tomcat`, `Weblogic` 같은 **웹 서버** (WEB) 또는 **웹 컨테이너** (WAS) 필요|
 |목적| Library나 일반 Application 배포 | Web Application 배포 목적|
-|구조|[Jar 파일 구조](####Jar-파일-구조)| [War 파일 구조](####War-파일-구조) | 
+|구조|[Jar 파일 구조](#jar-파일-구조)| [War 파일 구조](#war-파일-구조) | 
 
 #### Jar 파일 구조
 
