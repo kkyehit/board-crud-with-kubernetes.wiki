@@ -32,3 +32,33 @@
 [jar](https://ko.wikipedia.org/wiki/JAR_(%ED%8C%8C%EC%9D%BC_%ED%8F%AC%EB%A7%B7))  
 [jar vs war](https://ifuwanna.tistory.com/224)
 [jar, war 차이 정리](http://itnovice1.blogspot.com/2019/01/jar-war.html)
+[][└─board-0.0.1-SNAPSHOT
+    ├─BOOT-INF
+    │  │  classpath.idx
+    │  │  
+    │  ├─classes
+    │  │  │  application.yml	( 작성한 application.yml 내용이다. )
+    │  │  │  
+    │  │  └─com		(작성한 code들이 .jar 형태로 포함된다.)
+    │  │      └─project
+    │  │          └─board
+    │  │              ├─config
+    │  │              ├─controller
+    │  │              ├─model
+    │  │              ├─repository
+    │  │              └─service
+    │  └─lib			(POM.xml의 dependency에 작성한 Library가 포함된다.)
+    ├─META-INF
+    │  │  MANIFEST.MF
+    │  │  
+    │  └─maven
+    │      └─com.project.board
+    │          └─board
+    │                  pom.properties	 ( project에 대한 groupId, artifactId, version 정보가 포함된다. )
+    │                  pom.xml		 ( 작성한 pom.xml 내용이다. )
+    │                  
+    └─org
+        └─springframework 
+            └─boot			 (Spring Boot와 관련된 class들과 jar파일이 포함된다.)
+                └─loader
+                            ][]
