@@ -10,6 +10,8 @@ public class BoardApplication {
 }
 ```
 
+> Tomcat에서 실행이 되지 않는다.
+
 ```java
 /*수정 후*/
 @SpringBootApplication
@@ -27,6 +29,8 @@ public class BoardApplication extends SpringBootServletInitializer {
 
 }
 ```
+
+> Tomcat에서 실행이 되고 .jsp 페이지 까지 접근된다.
 
 ### Tomcat 명령어
 
