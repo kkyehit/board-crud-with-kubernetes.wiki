@@ -105,10 +105,22 @@
 ### Jar로 실행하면서 JSP 쓰는 방법
 - `./src/main/webapp/WEB-INF/view/`에 `*.jsp`를 추가한다.
 
+### MANIFEST.MF
+- `Menifest 파일`의 내용을 `이름-값` 쌍이다.
+- `JVM`에게 `Application`의 진입점을 알려준다. 
+    - 진입 점은 `public static void main(String []args)`가 있는 Class이다.
+    - `Main-Class: classname`
+-  다른 jar 파일을 참조할 수 있다.
+    - `Class-Path: servlet.jar infobus.jar`
+- 패키지 버전 관리
+    - `Implementation-Title: board`
+    - `Implementation-Version: 0.0.1-SNAPSHOT`
+
 ***
 ##### ref.
 [war](https://dololak.tistory.com/31)  
 [war 배포](https://zetawiki.com/wiki/%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8_war_%ED%8C%8C%EC%9D%BC%EB%A1%9C_%ED%86%B0%EC%BA%A3%EC%97%90_%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)  
 [jar](https://ko.wikipedia.org/wiki/JAR_(%ED%8C%8C%EC%9D%BC_%ED%8F%AC%EB%A7%B7))  
 [jar vs war](https://ifuwanna.tistory.com/224)
-[jar, war 차이 정리](http://itnovice1.blogspot.com/2019/01/jar-war.html)
+[jar, war 차이 정리](http://itnovice1.blogspot.com/2019/01/jar-war.html)  
+[java에서 MANIDEST.MF 사용](https://c10106.tistory.com/6572?category=679528)
