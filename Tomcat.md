@@ -91,8 +91,9 @@ set "MYSQL_USER=<MySql user>"
 
 ***
 #### ref.
-[Apache tomcat](https://ko.wikipedia.org/wiki/%EC%95%84%ED%8C%8C%EC%B9%98_%ED%86%B0%EC%BA%A3)
-[Tomcat의 설정과 동작](https://kchanguk.tistory.com/4)
+[Apache tomcat](https://ko.wikipedia.org/wiki/%EC%95%84%ED%8C%8C%EC%B9%98_%ED%86%B0%EC%BA%A3)  
+[Apache Tomcat 차이](https://wodonggun.github.io/wodonggun.github.io/study/%EC%95%84%ED%8C%8C%EC%B9%98-%ED%86%B0%EC%BA%A3-%EC%B0%A8%EC%9D%B4.html)  
+[Tomcat의 설정과 동작](https://kchanguk.tistory.com/4)  
 [Tomcat 명령어_개발자 밍구](https://mingggu.tistory.com/89)  
 [Tomcat에 .war 파일 배포](https://its-easy.tistory.com/4)  
 [Spring Boot Project Tomcat에 배포](https://steady-hello.tistory.com/53)  
