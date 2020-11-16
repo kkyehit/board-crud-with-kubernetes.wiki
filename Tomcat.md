@@ -52,7 +52,10 @@ public class BoardApplication extends SpringBootServletInitializer {
 }
 ```
 
-> Tomcat에서 실행이 되고 .jsp 페이지 까지 접근된다.
+> `Tomcat`에서 실행이 되고 `.jsp` 페이지 까지 접근 된다.
+> `Spring`을 `Apache Tomcat` 같은 `Servlet Container` 에서 동작하기 위해서는 `Web.xml`에 `Spring WebApplicationContext`를 구성 하는 작업이 필요하다. 
+>   - 대표적으로 `서블릿 애플리케이션 컨텍스트(DispatcherServlet)`를 `web.xml`에 등록 하는 것
+> `WebApplicationInitializer 인터페이스`는 `Spring Framework`에서 제공하는 `web.xml`에 작성하는 것을 대체하는 방법으로 `Servlet 3.0` 이상 환경에서 `web.xml`를 대신하여 `ServletContext`를 프로그래밍적으로 다룰 수 있다.
 
 ### Tomcat 명령어
 
