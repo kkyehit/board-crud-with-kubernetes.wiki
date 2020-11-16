@@ -109,9 +109,8 @@ set "MYSQL_USER=<MySql user>"
       - `tomcat server.xml`에 설정을 추가하면 디렉토리 이름과 상관없이 url에 루트로 접근이 가능하다.
       ```xml
 
-      <Host name="localhost"  appBase="webapps"
-            unpackWARs="true" autoDeploy="true">
-	<Context path = "" docBase="board-0.0.1-SNAPSHOT" reloadable="false" />
+      <Host name="localhost"  appBase="webapps" unpackWARs="true" autoDeploy="true">
+        <Context path = "" docBase="board-0.0.1-SNAPSHOT" reloadable="false" />
         ...
       </Host>
       ```
