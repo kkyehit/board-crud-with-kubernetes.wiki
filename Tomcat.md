@@ -95,6 +95,18 @@ set "MYSQL_URL=<MySql url>"
 set "MYSQL_USER=<MySql user>"
 ```
 
+### Tomcat의 Context
+- tomcat에서 작동하는 하나의 `web application`을 `context`라고 한다.  
+#### 새로 추가한 Application을 'Root Context'로 설정하는 두 가지 방법
+  - 첫 번째 :
+    -  `maven`에서 `war파일`을 만들때 `pom.xml`에 설정으로 이름을 바꿀 수 있다.  
+      ```xml
+      <build>
+        <finalName>ROOT</finalName>
+      </build>
+      ```
+
+
 
 ***
 #### ref.
@@ -108,4 +120,5 @@ set "MYSQL_USER=<MySql user>"
 [servlet과 servlet container 정의](https://diaryofgreen.tistory.com/31)  
 [prefix설정](https://stackoverflow.com/questions/12893491/tomcat-url-prefix)  
 [서버 프로그래밍에 대한 이해 context.xml /server.xml / web.xml](https://sallykim5087.tistory.com/130)
-[Apache Tomcat Context 설정](https://sambalim.tistory.com/76)
+[Apache Tomcat Context 설정](https://sambalim.tistory.com/76)  
+[tomcat Context 설정](https://m.blog.naver.com/PostView.nhn?blogId=goddlaek&logNo=220937395931&proxyReferer=https:%2F%2Fwww.google.com%2F)  
