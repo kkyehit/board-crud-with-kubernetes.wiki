@@ -1,3 +1,13 @@
+### Servlet이란?
+- 클라이언트가 어떠한 요청을 하면 그에 대한 결과를 다시 전송해주어야 하는데, 이러한 역할을 하는 자바 프로그램이다.
+- `MVC 패턴`에서 `Controller`로 이용된다.
+
+### Servlet Container란?
+- `Servlet`만들면 이를 관리해주는 것이 필요한데, 그러한 역할을 하는 것이 바로 `Servlet Container`이다.
+- 일반적으로 통신을 하기 위해서는 `Socket`을 만들고 listen(), accept() 등을 수행해야하지만 `Servlet Container`는 이러한 기능을 `API`로 제공하여 복잡한 과정 없이 `Servlet`과 `Web Server`가 손쉽게 통신할 수 있게 해준다.
+- `Servlet Class`를 로딩하여 `Instance`로 만들고, 초기화 메소드 호출 및 요청에 대한 적절한 `Servlet` 메소드를 호출한다. 또한, `Servlet`이 생명을 다 한 순간에는 적절하게 `Garbage Collection`을 진행한다.
+- `Servlet Container`는 요청이 올 때 마다 새로운 자바 `thread`를 하나 생성하는데, `HTTP` service 메소드를 실행하고 나면, `thread`는 종료된다.
+- 일반적으로 보안 관리는 `XML 배포 서술자` 에 기록하므로, 보안에 대해 수정할 일이 생겨도 자바 소스 코드를 수정하여 다시 컴파일 하지 않아도 보안 관리가 가능하다. 따라서 `Servlet Container`를 사용하면 개발자는 보안에 관련된 내용을 `Servlet` 또는 자바 `Class`에 구현해 놓지 않아도 됩니다.
 
 ### Spring 공식 문서 [link](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-developing-web-applications)
 
@@ -143,6 +153,7 @@ public class WebController {
      
 ***  
 ##### ref.
+[서블릿(Servlet이란?)](https://mangkyu.tistory.com/14)
 [갓대희의 작은공간](https://goddaehee.tistory.com/204)  
 [jstl](https://daesuni.github.io/jstl/)  
 [jasper](https://thisisnew-storage.tistory.com/6)
