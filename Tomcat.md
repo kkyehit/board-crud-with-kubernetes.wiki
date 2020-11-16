@@ -1,8 +1,11 @@
 ## Tomcat
 - `Servlet Container`(또는` Web Container`)만 있는 `Web Application Server`이다.
-- `톰캣`은 웹 서버와 연동하여 실행할 수 있는 자바 환경을 제공하여 `자바서버 페이지(JSP)`와 `자바 서블릿`이 실행할 수 있는 환경을 제공하고 있다. 
-- `톰캣`은 관리툴을 통해 설정을 변경할 수 있지만, `XML 파일`을 편집하여 설정할 수도 있다. 
-- `톰캣`은 HTTP 서버도 자체 내장하기도 한다.
+- `Tomcat`은 웹 서버와 연동하여 실행할 수 있는 자바 환경을 제공하여 `자바서버 페이지(JSP)`와 `자바 서블릿`이 실행할 수 있는 환경을 제공하고 있다. 
+- `Tomcat`은 관리툴을 통해 설정을 변경할 수 있지만, `XML 파일`을 편집하여 설정할 수도 있다. 
+- `Tomcat`은 HTTP 서버도 자체 내장하기도 한다.
+#### `Apache Tomcat`
+- `Tomcat`이 `Apache`의 기능 일부를 가져와서 제공해주는 형태이기 때문에 같이 합쳐서 부른다
+- `Apache`: `Web server`로 정적인 페이지만 처리하는 역할을 한다.
 
 ## Tomcat의 동작 원리
   1. `Http Request`를 `Servlet Container`에 전송한다.
