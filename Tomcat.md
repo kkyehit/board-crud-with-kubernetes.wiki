@@ -1,5 +1,4 @@
 
-## Tomcat 작동원리
 ## Tomcat의 동작 원리
   1. `Http Request`를 `Servlet Container`에 전송한다.
   1. `Servlet Container`는 `HttpServletRequest`, `HttpServletResponse` 두 객체를 생성한다.
