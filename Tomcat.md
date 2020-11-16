@@ -108,3 +108,4 @@ set "MYSQL_USER=<MySql user>"
 [servlet과 servlet container 정의](https://diaryofgreen.tistory.com/31)  
 [prefix설정](https://stackoverflow.com/questions/12893491/tomcat-url-prefix)  
 [서버 프로그래밍에 대한 이해 context.xml /server.xml / web.xml](https://sallykim5087.tistory.com/130)
+[Apache Tomcat Context 설정](https://sambalim.tistory.com/76)
