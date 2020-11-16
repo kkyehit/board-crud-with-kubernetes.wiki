@@ -16,6 +16,7 @@
 - 자바 소스코드로 작성된 부분은 웹 브라우저로 보내는 것이 아니라 웹 서버에서 실행되는 부분이다.
 - `Servlet` 규칙은 복집하기 때문에 `JSP`가 나오게 되었는데 `JSP`는 `WAS(Web Application Server)`에 의하여 `Servlet Class`로 변환하여 사용되어 진다.
   - 만약 `Servlet`만 사용하여 사용자가 요청한 웹 페이지를 보여주려면 `println()`를 사용하여 HTML 문서를 작성해야 하는데 이는 추가/수정을 어렵게 하고, 가독성도 떨어지기 때문에 `JSP`를 사용하여 `Business Logic`과 `Presentation Logic`을 분리한다.
+- 스크립트로 작성된 `JSP`는 `.class`로 `Compile`되고 이는 `Servlet Container`에 적재되어 서비스 된다.
 
 ### Spring 공식 문서 [link](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-developing-web-applications)
 
