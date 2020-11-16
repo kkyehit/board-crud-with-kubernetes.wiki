@@ -1,3 +1,8 @@
+## Tomcat
+- `Servlet Container`(또는` Web Container`)만 있는 `Web Application Server`이다.
+- `톰캣`은 웹 서버와 연동하여 실행할 수 있는 자바 환경을 제공하여 `자바서버 페이지(JSP)`와 `자바 서블릿`이 실행할 수 있는 환경을 제공하고 있다. 
+- `톰캣`은 관리툴을 통해 설정을 변경할 수 있지만, `XML 파일`을 편집하여 설정할 수도 있다. 
+- `톰캣`은 HTTP 서버도 자체 내장하기도 한다.
 
 ## Tomcat의 동작 원리
   1. `Http Request`를 `Servlet Container`에 전송한다.
@@ -86,6 +91,7 @@ set "MYSQL_USER=<MySql user>"
 
 ***
 #### ref.
+[Apache tomcat](https://ko.wikipedia.org/wiki/%EC%95%84%ED%8C%8C%EC%B9%98_%ED%86%B0%EC%BA%A3)
 [Tomcat의 설정과 동작](https://kchanguk.tistory.com/4)
 [Tomcat 명령어_개발자 밍구](https://mingggu.tistory.com/89)  
 [Tomcat에 .war 파일 배포](https://its-easy.tistory.com/4)  
