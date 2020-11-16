@@ -18,6 +18,11 @@
   - 만약 `Servlet`만 사용하여 사용자가 요청한 웹 페이지를 보여주려면 `println()`를 사용하여 HTML 문서를 작성해야 하는데 이는 추가/수정을 어렵게 하고, 가독성도 떨어지기 때문에 `JSP`를 사용하여 `Business Logic`과 `Presentation Logic`을 분리한다.
 - 스크립트로 작성된 `JSP`는 `Servlet` 파일로 변환되고(`.Java`)  `.class`로 `Compile`된다. 그리고 `Servlet Container`에 적재되어 서비스 된다.
 
+### 서블릿 표준 규약
+- `WEB-INF > classes 폴더`에 Class 파일이 위치하도록 정의
+- `Web.xml`에 `Servlet Class`를 위치시킨다. 
+  - `Servlet 3.0` 부터는 `@WebServlet`을 사용하면 `Web.xml`에 등록하지 않아도 된다. `@WebServlet`의 `urlPattern` 속성에 매핑할 `url`을 지정한다.
+ 
 ### Spring 공식 문서 [link](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-developing-web-applications)
 
 #### 7.1.9. Template Engines
@@ -164,7 +169,8 @@ public class WebController {
 ##### ref.
 [서블릿(Servlet이란?)](https://mangkyu.tistory.com/14)  
 [JSP 작동 원리](http://www.libqa.com/wiki/155)  
-[war 파일](https://velog.io/@ljina0218/war-%ED%8C%8C%EC%9D%BC)  
+[war 파일](https://velog.io/@ljina0218/war-%ED%8C%8C%EC%9D%BC) 
+[Servlet 기초](https://dlsdn73.tistory.com/590)   
 [갓대희의 작은공간](https://goddaehee.tistory.com/204)  
 [jstl](https://daesuni.github.io/jstl/)  
 [jasper](https://thisisnew-storage.tistory.com/6)
