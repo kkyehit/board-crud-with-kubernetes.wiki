@@ -8,6 +8,7 @@
 - `Servlet Class`를 로딩하여 `Instance`로 만들고, 초기화 메소드 호출 및 요청에 대한 적절한 `Servlet` 메소드를 호출한다. 또한, `Servlet`이 생명을 다 한 순간에는 적절하게 `Garbage Collection`을 진행한다.
 - `Servlet Container`는 요청이 올 때 마다 새로운 자바 `thread`를 하나 생성하는데, `HTTP` service 메소드를 실행하고 나면, `thread`는 종료된다.
 - 일반적으로 보안 관리는 `XML 배포 서술자` 에 기록하므로, 보안에 대해 수정할 일이 생겨도 자바 소스 코드를 수정하여 다시 컴파일 하지 않아도 보안 관리가 가능하다. 따라서 `Servlet Container`를 사용하면 개발자는 보안에 관련된 내용을 `Servlet` 또는 자바 `Class`에 구현하지 않아도 된다.
+-  `Tomcat`은 `Servlet Container`이다
 
 ### JSP
 - `JSP`는 `HTML` 코드 속에 `Java` 소스코드가 들어가는 구조를 갖는 Web Application Programming 기술
