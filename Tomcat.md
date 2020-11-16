@@ -106,4 +106,5 @@ set "MYSQL_USER=<MySql user>"
 [Spring Boot Project Tomcat에 배포](https://steady-hello.tistory.com/53)  
 [왜 SpringBootServletInitializer를 사용해야 할까](https://medium.com/@SlackBeck/spring-boot-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-war%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%A0-%EB%95%8C-%EC%99%9C-springbootservletinitializer%EB%A5%BC-%EC%83%81%EC%86%8D%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94%EA%B1%B8%EA%B9%8C-a07b6fdfbbde)  
 [servlet과 servlet container 정의](https://diaryofgreen.tistory.com/31)  
-[prefix설정](https://stackoverflow.com/questions/12893491/tomcat-url-prefix)
+[prefix설정](https://stackoverflow.com/questions/12893491/tomcat-url-prefix)  
+[서버 프로그래밍에 대한 이해 context.xml /server.xml / web.xml](https://sallykim5087.tistory.com/130)
