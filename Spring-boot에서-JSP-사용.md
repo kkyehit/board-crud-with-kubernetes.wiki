@@ -190,5 +190,8 @@ public class WebController {
 [Dispatcher-Servlet이란](https://mangkyu.tistory.com/18)  
 [갓대희의 작은공간](https://goddaehee.tistory.com/204)  
 [jstl](https://daesuni.github.io/jstl/)  
-[jasper](https://thisisnew-storage.tistory.com/6)
+[jasper](https://thisisnew-storage.tistory.com/6)  
+[spring과 spring boot의 차이](https://annajinee.tistory.com/20)  
+[[Spring/링크] Spring(MVC) 와 Spring Boot의 차이](https://it-and-life.tistory.com/276)  
+[Spring Boot vs. Spring MVC vs. Spring 의 비교](http://blog.naver.com/PostView.nhn?blogId=sthwin&logNo=221271008423&parentCategoryNo=&categoryNo=50&viewDate=&isShowPopularPosts=true&from=search)  
 
