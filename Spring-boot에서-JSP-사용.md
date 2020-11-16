@@ -20,7 +20,7 @@
 
 ### 서블릿 표준 규약
 - `WEB-INF > classes 폴더`에 Class 파일이 위치하도록 정의
-- `Web.xml`에 `Servlet Class`를 위치시킨다. 
+- `Web.xml`에 `Servlet Class`를 등록한다. 
   - `Servlet 3.0` 부터는 `@WebServlet`을 사용하면 `Web.xml`에 등록하지 않아도 된다. `@WebServlet`의 `urlPattern` 속성에 매핑할 `url`을 지정한다.
  
 ### Spring 공식 문서 [link](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-developing-web-applications)
