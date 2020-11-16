@@ -110,6 +110,7 @@
 - `JVM`에게 `Application`의 진입점을 알려준다. 
     - 진입 점은 `public static void main(String []args)`가 있는 Class이다.
     - `Main-Class: classname`
+    -  `Spring Boot 프로젝트`의 경우 `MANIFEST파일`을 확인하면 `org.springframework.boot.loader.JarLauncher`라는 클래스로 설정되어 있다.
 -  다른 jar 파일을 참조할 수 있다.
     - `Class-Path: servlet.jar infobus.jar`
 - 패키지 버전 관리
@@ -123,4 +124,5 @@
 [jar](https://ko.wikipedia.org/wiki/JAR_(%ED%8C%8C%EC%9D%BC_%ED%8F%AC%EB%A7%B7))  
 [jar vs war](https://ifuwanna.tistory.com/224)
 [jar, war 차이 정리](http://itnovice1.blogspot.com/2019/01/jar-war.html)  
-[java에서 MANIDEST.MF 사용](https://c10106.tistory.com/6572?category=679528)
+[java에서 MANIDEST.MF 사용](https://c10106.tistory.com/6572?category=679528)  
+[SpringBoot 구동 원리](https://seongmun-hong.github.io/springboot/Spring-boot-Spring-Boot-Principal)
