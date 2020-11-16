@@ -9,6 +9,12 @@
 - `Servlet Container`는 요청이 올 때 마다 새로운 자바 `thread`를 하나 생성하는데, `HTTP` service 메소드를 실행하고 나면, `thread`는 종료된다.
 - 일반적으로 보안 관리는 `XML 배포 서술자` 에 기록하므로, 보안에 대해 수정할 일이 생겨도 자바 소스 코드를 수정하여 다시 컴파일 하지 않아도 보안 관리가 가능하다. 따라서 `Servlet Container`를 사용하면 개발자는 보안에 관련된 내용을 `Servlet` 또는 자바 `Class`에 구현하지 않아도 된다.
 
+### JSP
+- `JSP`는 `HTML` 코드 속에 `Java` 소스코드가 들어가는 구조를 갖는 Web Application Programming 기술
+- `HTML`속에서 자바코드는 `<% 소스코드 %>` 또는 `<%= 소스코드 =%>`형태로 사용된다.
+- 자바 소스코드로 작성된 부분은 웹 브라우저로 보내는 것이 아니라 웹 서버에서 실행되는 부분이다.
+- `Servlet` 규칙은 복집하기 때문에 `JSP`가 나오게 되었는데 `JSP`는 `WAS(Web Application Server)`에 의하여 `Servlet Class`로 변환하여 사용되어 진다.
+
 ### Spring 공식 문서 [link](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-developing-web-applications)
 
 #### 7.1.9. Template Engines
