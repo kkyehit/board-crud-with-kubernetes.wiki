@@ -3,7 +3,7 @@
 - `MVC 패턴`에서 `Controller`로 이용된다.
 
 ### Servlet Container란?
-- `Servlet`만들면 이를 관리해주는 것이 필요한데, 그러한 역할을 하는 것이 바로 `Servlet Container`이다.
+- `Servlet`을 만들면 이를 관리해주는 것이 필요한데, 그러한 역할을 하는 것이 바로 `Servlet Container`이다.
 - 일반적으로 통신을 하기 위해서는 `Socket`을 만들고 listen(), accept() 등을 수행해야하지만 `Servlet Container`는 이러한 기능을 `API`로 제공하여 복잡한 과정 없이 `Servlet`과 `Web Server`가 손쉽게 통신할 수 있게 해준다.
 - `Servlet Class`를 로딩하여 `Instance`로 만들고, 초기화 메소드 호출 및 요청에 대한 적절한 `Servlet` 메소드를 호출한다. 또한, `Servlet`이 생명을 다 한 순간에는 적절하게 `Garbage Collection`을 진행한다.
 - `Servlet Container`는 요청이 올 때 마다 새로운 자바 `thread`를 하나 생성하는데, `HTTP` service 메소드를 실행하고 나면, `thread`는 종료된다.
@@ -22,6 +22,22 @@
 - `WEB-INF > classes 폴더`에 Class 파일이 위치하도록 정의
 - `Web.xml`에 `Servlet Class`를 등록한다. 
   - `Servlet 3.0` 부터는 `@WebServlet`을 사용하면 `Web.xml`에 등록하지 않아도 된다. `@WebServlet`의 `urlPattern` 속성에 매핑할 `url`을 지정한다.
+
+### Dispatcher Servlet
+- `Servlet Container`에서 HTTP 프로토콜을 통해 들어오는 모든 요청을 중앙 집중식으로 처리해주는 `Front Controller`
+- `Tomcat`과 같은 `Servlet Container`가 요청을 받는데 이때 앞에서 서버로 들어오는 모든 요청을 처리하는 `Front Controller`를 `Spring`에서 정의하고 이를 `Dispatcher Servlet`이라고 한다.
+- 공통적인 처리 작업을 `Dispatcher Servlet`에서 수행하고 적절할 세부 Controller로 작업을 전달한다.
+- 기존에는 모든 `Servlet`에 대한 `URL 매핑`을 위해 `web.xml`에 모두 등록해주어야 했지만, `dispatcher-servlet`이 모든 요청을 handling 하게 되어 작업이 편리해졌다.
+
+#### 동작 원리
+  1. Client가 URL을 이용해 요청을 한다.
+  2. DispatcherServlet에서 URL에 매핑할 Controller가 있는지 검색한다.
+  3. 해당 Controller에게 처리를 요청한다.
+  4. Controller는 Client의 요청을 처리하고 결과를 출력할 View의 이름을 DispatcherServlet에게 전달한 후 DispatcherServlet가 ViewResolver에게 전달한다.
+  5. ViewResolver는 View 이름를 토대로 View를 검색한다.
+  6. ViewResolver에서 처리 경과를 View에게 송신한다.
+  7. 처리 결과가 포함된 View를 DispatcherServlet에게 전달한다.
+  8. DispatcherServlet은 최종결과를 Client에게 보낸다.
  
 ### Spring 공식 문서 [link](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-developing-web-applications)
 
