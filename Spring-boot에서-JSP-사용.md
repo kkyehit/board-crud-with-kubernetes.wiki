@@ -161,7 +161,8 @@ public class WebController {
      
 ***  
 ##### ref.
-[서블릿(Servlet이란?)](https://mangkyu.tistory.com/14)
+[서블릿(Servlet이란?)](https://mangkyu.tistory.com/14)  
+[JSP 작동 원리](http://www.libqa.com/wiki/155)  
 [갓대희의 작은공간](https://goddaehee.tistory.com/204)  
 [jstl](https://daesuni.github.io/jstl/)  
 [jasper](https://thisisnew-storage.tistory.com/6)
