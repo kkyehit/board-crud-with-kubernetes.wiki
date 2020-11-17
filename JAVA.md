@@ -116,6 +116,6 @@ Main-class: com.project.board.myClass
 ```
 
 ***
-[자바 클래스패스(classpath)란?](https://effectivesquid.tistory.com/entry/%EC%9E%90%EB%B0%94-%ED%81%B4%EB%9E%98%EC%8A%A4%ED%8C%A8%EC%8A%A4classpath%EB%9E%80)
-[터미널, 콘솔 환경에서 jar파일 만들기](https://korbillgates.tistory.com/168)
+[자바 클래스패스(classpath)란?](https://effectivesquid.tistory.com/entry/%EC%9E%90%EB%B0%94-%ED%81%B4%EB%9E%98%EC%8A%A4%ED%8C%A8%EC%8A%A4classpath%EB%9E%80)  
+[터미널, 콘솔 환경에서 jar파일 만들기](https://korbillgates.tistory.com/168)  
 [자바 환경변수](https://hyoje420.tistory.com/7)
