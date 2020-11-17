@@ -40,7 +40,7 @@
       │ ├─com.fasterxml.jackson.module:jackson-module-parameter-names:2.11.0
       ├─org.springframework.boot:spring-boot-starter-tomcat:2.3.1.RELEASE
       ├─org.springframework:spring-web:5.2.7.RELEASE
-      ├─org.springframework:spring-webmvc:5.2.7.RELEASE
+      └─org.springframework:spring-webmvc:5.2.7.RELEASE
       ```
 
 ***
