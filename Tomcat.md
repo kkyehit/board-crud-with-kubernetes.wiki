@@ -54,7 +54,9 @@ public class BoardApplication extends SpringBootServletInitializer {
 
 > `Tomcat`에서 실행이 되고 `.jsp` 페이지 까지 접근 된다.  
 > `Spring`을 `Apache Tomcat` 같은 `Servlet Container` 에서 동작하기 위해서는 `Web.xml`에 `Spring WebApplicationContext`를 구성 하는 작업이 필요하다.  
->   - 대표적으로 `서블릿 애플리케이션 컨텍스트(DispatcherServlet)`를 `web.xml`에 등록 하는 것   
+>   - `web.xml`은 서블릿 배포 기술자이다. 
+>   - Tomcat과 같은 WAS가 최초로 구동될 때 `WEB-INF`디렉토리에 존재하는 `web.xml`을 읽고 Application설정을 구성한다. 
+>   - 대표적으로 `서블릿 애플리케이션 컨텍스트(DispatcherServlet)`를 `web.xml`에 등록 하는 것이 있다.   
 >
 > `WebApplicationInitializer 인터페이스`는 `Spring Framework`에서 제공하는 `web.xml`에 작성하는 것을 대체하는 방법으로 `Servlet 3.0` 이상 환경에서 `web.xml`를 대신하여 `ServletContext`를 프로그래밍적으로 다룰 수 있다.
 
@@ -130,3 +132,4 @@ set "MYSQL_USER=<MySql user>"
 [서버 프로그래밍에 대한 이해 context.xml /server.xml / web.xml](https://sallykim5087.tistory.com/130)
 [Apache Tomcat Context 설정](https://sambalim.tistory.com/76)  
 [tomcat Context 설정](https://m.blog.naver.com/PostView.nhn?blogId=goddlaek&logNo=220937395931&proxyReferer=https:%2F%2Fwww.google.com%2F)  
+[WEB.xml 분석](https://m.blog.naver.com/PostView.nhn?blogId=blogpyh&logNo=221128330192&proxyReferer=https:%2F%2Fwww.google.com%2F)  
