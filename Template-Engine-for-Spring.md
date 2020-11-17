@@ -1,4 +1,4 @@
-[Template Engine for Spring](https://www.baeldung.com/spring-template-engines)
+[Template Engine for Spring](https://www.baeldung.com/spring-template-engines)  
 [Introduction to Using Thymeleaf in Spring](https://www.baeldung.com/thymeleaf-in-spring-mvc)
 1. 개요  
 Spring Web Framework는 MVC 패턴을 기반으로 구축되었다. 이를 통해 JSP에서 다양한 Template Engine에 이르기까지 다양한 View 기술을 사용할 수 있다.  
