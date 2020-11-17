@@ -108,3 +108,72 @@ Spring boot에서는 spring-boot-starter-thymeleaf 의존성을 사용해 thymel
     <version>2.3.3.RELEASE</version>
 </dependency>
 ```
+
+5. FreeMarker
+FreeMarker는 Apache Software Foundation에서 구현한 자바 기반의 Template Engine이다. FreeMarker Template 언어를 이용하여 작성된 template file을 기반으로 web page, source code, xml 파일 등을 생성할 수 있다.  
+project에서 template을 사용하기 위해 freemarker dependency를 추가해야한다.
+```xml
+<dependency>
+    <groupId>org.freemarker</groupId>
+    <artifactId>freemarker</artifactId>
+    <version>2.3.23</version>
+</dependency>
+```  
+```xml
+<dependency>
+    <groupId>org.springframework</groupId>
+    <artifactId>spring-context-support</artifactId>
+    <version>5.2.8.RELEASE</version>
+</dependency>
+```  
+Spring MVC에서 FreeMarker를 사용하기 위해 template 파일의 위치를 기술한 FreemarkerConfigurer bean를 정의해야 한다.
+```Java
+@Configuration
+@EnableWebMvc
+public class FreemarkerConfiguration {
+ 
+    @Bean 
+    public FreeMarkerConfigurer freemarkerConfig() { 
+        FreeMarkerConfigurer freeMarkerConfigurer = new FreeMarkerConfigurer(); 
+        freeMarkerConfigurer.setTemplateLoaderPath("/WEB-INF/views/");
+        return freeMarkerConfigurer; 
+    }
+}
+```  
+그리고 FreeMarkerViewResolver타입의 ViewResolver bean을 정의한다.
+```java
+@Bean 
+public FreeMarkerViewResolver freemarkerViewResolver() { 
+    FreeMarkerViewResolver resolver = new FreeMarkerViewResolver(); 
+    resolver.setCache(true); 
+    resolver.setPrefix(""); 
+    resolver.setSuffix(".ftl"); 
+    return resolver; 
+}
+```  
+FreeMarker를 이용해서 WEB-INF/views에 HTML template을 생성한다.
+```HTML
+<#import "/spring.ftl" as spring/>
+<html>
+    <head>
+        <meta charset="ISO-8859-1" />
+        <title>User Registration</title>
+    </head>
+    <body>
+        <form action="register" method="post">
+            <@spring.bind path="user" />
+            Email: <@spring.formInput "user.email"/>
+            Password: <@spring.formPasswordInput "user.password"/>
+            <input type="submit" value="Submit" />
+        </form>
+    </body>
+</html>
+```
+SpringBoot의 경우 spring-boot-starter-freemarker만 추가하면 된다.
+```xml
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-freemarker</artifactId>
+    <version>2.3.3.RELEASE</version>
+</dependency>
+```
