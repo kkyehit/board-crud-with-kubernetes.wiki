@@ -21,26 +21,26 @@
     - Spring Boot Starter Web에는 spring-webmvc가 포함된다.
       ```
       org.springframework.boot:spring-boot-starter-web:2.3.1.RELEASE
-        org.springframework.boot:spring-boot-starter:2.3.1.RELEASE
-          org.springframework.boot:spring-boot:2.3.1.RELEASE
-          org.springframework.boot:spring-boot-autoconfigure:2.3.1.RELEASE
-          org.springframework.boot:spring-boot-starter-logging:2.3.1.RELEASE
-            ch.qos.logback:logback-classic:1.2.3
-            org.apache.logging.log4j:log4j-to-slf4j:2.13.3
-            org.slf4j:jul-to-slf4j:1.7.30
-          jakarta.annotation:jakarta.annotation-api:1.3.5
-          org.springframework:spring-core:5.2.7.RELEASE
-          org.yaml:snakeyaml:1.26
-        org.springframework.boot:spring-boot-starter-json:2.3.1.RELEASE
-          org.springframework.boot:spring-boot-starter:2.3.1.RELEASE
-          org.springframework:spring-web:5.2.7.RELEASE
-          com.fasterxml.jackson.core:jackson-databind:2.11.0
-          com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.11.0
-          com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.11.0
-          com.fasterxml.jackson.module:jackson-module-parameter-names:2.11.0
-        org.springframework.boot:spring-boot-starter-tomcat:2.3.1.RELEASE
-        org.springframework:spring-web:5.2.7.RELEASE
-        org.springframework:spring-webmvc:5.2.7.RELEASE
+      ├─org.springframework.boot:spring-boot-starter:2.3.1.RELEASE
+      │ ├─org.springframework.boot:spring-boot:2.3.1.RELEASE
+      │ ├─org.springframework.boot:spring-boot-autoconfigure:2.3.1.RELEASE
+      │ ├─org.springframework.boot:spring-boot-starter-logging:2.3.1.RELEASE
+      │ ├─ch.qos.logback:logback-classic:1.2.3
+      │ │ ├─org.apache.logging.log4j:log4j-to-slf4j:2.13.3
+      │ │ ├─org.slf4j:jul-to-slf4j:1.7.30
+      │ ├─jakarta.annotation:jakarta.annotation-api:1.3.5
+      │ ├─org.springframework:spring-core:5.2.7.RELEASE
+      │ ├─org.yaml:snakeyaml:1.26
+      ├─org.springframework.boot:spring-boot-starter-json:2.3.1.RELEASE
+      │ ├─org.springframework.boot:spring-boot-starter:2.3.1.RELEASE
+      │ ├─org.springframework:spring-web:5.2.7.RELEASE
+      │ ├─com.fasterxml.jackson.core:jackson-databind:2.11.0
+      │ ├─com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.11.0
+      │ ├─com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.11.0
+      │ ├─com.fasterxml.jackson.module:jackson-module-parameter-names:2.11.0
+      ├─org.springframework.boot:spring-boot-starter-tomcat:2.3.1.RELEASE
+      ├─org.springframework:spring-web:5.2.7.RELEASE
+      ├─org.springframework:spring-webmvc:5.2.7.RELEASE
       ```
 
 ***
