@@ -14,11 +14,11 @@
 - `Spring Boot`는 이를 해결하기 위해 .jar가 Application에 추가될 때 일부를 자동으로 설정한다.
 
 #### Spring Boot Starter Projects
-- Spring Boot Starter는 필요한 관련 종속성(Dependency)을 편하게 추가할 수 있는 기술자(Descriptor)이다.
-  - ex) Spring Boot Starter Web
-    - Spring MVC를 이용해 `Web Application` 개발을 하기 위해서는 spring-webmvc를 비롯한 jackson-databind, hibernate-vaildator, log4j 등을 의존성 목록에 추가해야 한다.
-    - Spring Boot에서는 spring-boot-starter-web 종속성을 기술함으로써 필요한 종속성과 호환되는 버전을 한번에 추가할 수 있다.
-    - Spring Boot Starter Web에는 spring-webmvc가 포함된다.
+- `Spring Boot Starter`는 필요한 관련 종속성(Dependency)을 편하게 추가할 수 있는 기술자(Descriptor)이다.
+  - ex) `Spring Boot Starter Web`
+    - `Spring MVC`를 이용해 `Web Application` 개발을 하기 위해서는 `spring-webmvc`를 비롯한 `jackson-databind`, `hibernate-vaildator`, `log4j` 등을 의존성 목록에 추가해야 한다.
+    - `Spring Boot`에서는 `spring-boot-starter-web` 종속성을 기술함으로써 필요한 종속성과 호환되는 버전을 한번에 추가할 수 있다.
+    - `Spring Boot Starter Web`에는 `spring-webmvc`가 포함된다.
       ```
       org.springframework.boot:spring-boot-starter-web:2.3.1.RELEASE
       ├─org.springframework.boot:spring-boot-starter:2.3.1.RELEASE
