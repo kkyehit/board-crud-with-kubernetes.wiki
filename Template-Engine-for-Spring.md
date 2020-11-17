@@ -24,7 +24,7 @@ public class ApplicationConfiguration implements WebMvcConfigurer {
 }
 ```  
 다음으로  /WEB-INF/views 에 JSP 파일을 위치시킨다.
-만약 Spring Boot에 파일을 추가하는 경우 ApplicationConfiguration class를 대신  application.properties 파일에서 속성을 정의 할 수 있다.  
+만약 Spring Boot에 파일을 추가하는 경우 ApplicationConfiguration class 대신  application.properties 파일에서 속성을 정의 할 수 있다.  
 ```xml
 spring.mvc.view.prefix: /WEB-INF/views/
 spring.mvc.view.suffix: .jsp
