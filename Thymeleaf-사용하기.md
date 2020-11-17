@@ -48,4 +48,5 @@ spring:
 </html>
 ```
 
-출처: [갓대희의 작은공간](https://goddaehee.tistory.com/204) 
+출처: [갓대희의 작은공간](https://goddaehee.tistory.com/204)   
+[Thymeleaf 사용 소감](https://blog.outsider.ne.kr/969)
