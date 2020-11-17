@@ -1,6 +1,6 @@
-## Template Engine
-- Template 양식과 
-- Web Template Engine
+## Template Engine  
+- Template 양식과 자료를 결합하여 문서를 만들어 내는 소프트웨어  
+- Web Template Engine  
   - 
 
 [[Template Engine] 템플릿 엔진(Template Engine)이란](https://gmlwjd9405.github.io/2018/12/21/template-engine.html)
