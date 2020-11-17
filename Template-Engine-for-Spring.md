@@ -30,7 +30,7 @@ spring.mvc.view.prefix: /WEB-INF/views/
 spring.mvc.view.suffix: .jsp
 ```  
 이 속성을 바탕으로 Spring Boot는 필요한 ViewResolver를 자동으로 구성한다.  
-4. Thymeleaf
+4. Thymeleaf  
 Thymeleaf는 HTML, XML, Text, Javascript, CSS 파일을 처리할 수 있는 Template Engine이다. 다른 Template Engine과는 달리 Template을 프로토타입으로 사용할 수 있다. 즉, 정적 파일로 볼 수 있다. (Back-end 없이 prototype으로 만들 수 있어 JSP와 같은 Template Engine에 비해 매우 빠르다.)  
 Spring에서 Thymeleaf를 사용하기 위해서는 thymeleaf과 thymeleaf-spring5 dependency를 추가해야 한다.
 ```xml
