@@ -10,7 +10,7 @@ Spring Web Framework는 MVC 패턴을 기반으로 구축되었다. 이를 통�
 JSP는 Spring에서 기본적으로 지원된다. (out-of-the-box: 별도의 설치나 구성이 필요 없이 바로 사용할 수 있는) JSP 파일을 Rendering 하기 위해 사용되는 ViewResolver bean의 type은 InternalResourceViewResolver이다.
 
 ```Java
-	@EnableWebMvc
+@EnableWebMvc
 @Configuration
 public class ApplicationConfiguration implements WebMvcConfigurer {
     @Bean
