@@ -7,3 +7,4 @@
 
 [스프링 프레임워크 뷰로 사용되는 Thymeleaf 와 jsp 의 비교](https://offbyone.tistory.com/410)  
 [Thymeleaf 간단 소개](https://webfirewood.tistory.com/96)
+[ThymeleafXML 설정](https://luigeesmansion.tistory.com/13)
