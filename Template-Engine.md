@@ -1,17 +1,3 @@
-<style>
-table th:first-of-type {
-    width: 10%;
-}
-table th:nth-of-type(2) {
-    width: 10%;
-}
-table th:nth-of-type(3) {
-    width: 50%;
-}
-table th:nth-of-type(4) {
-    width: 30%;
-}
-</style>
 
 ## Template Engine  
 - Template 양식과 자료를 결합하여 문서를 만들어 내는 소프트웨어
