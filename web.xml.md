@@ -1,1 +1,4 @@
-(개발 환경 구축하기 첫 번째 web.xml)[https://jayviii.tistory.com/7]
+
+[[web] web.xml 설정 내용, 역할](https://gmlwjd9405.github.io/2018/10/29/web-application-structure.html)  
+[서블릿 프로그래밍(1)](https://velog.io/@lej7122/Chapter03-%EC%84%9C%EB%B8%94%EB%A6%BF-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D1)  
+[개발 환경 구축하기 첫 번째 web.xml](https://jayviii.tistory.com/)
