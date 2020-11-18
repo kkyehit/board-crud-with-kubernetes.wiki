@@ -158,6 +158,19 @@ public class StudentController {
 ### 변환
 > 이중 대괄호 구문 {{}}은 표시 할 데이터의 형식을 지정하는 데 사용된다.
 
+### 변수와 링크 사용
+```HTML
+<td colspan="3">
+  <center th:with="prev=${pageNum - 1}, next=${pageNum + 1}">
+    <a th:href="@{/web/boards(pageNum=${prev})}">prev</a>
+    <a th:text="${pageNum}"></a>
+    <a th:href="@{/web/boards(pageNum=${next})}">next</a>
+  </center>
+</td>
+```  
+> th:with는 값을 정의한다.
+> th:href는 링크를 생성한다.
+
 
  
 출처: [갓대희의 작은공간](https://goddaehee.tistory.com/204)   
