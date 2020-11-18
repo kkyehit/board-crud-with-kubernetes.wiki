@@ -127,6 +127,15 @@ public class StudentController {
 
 > SpringInputGeneralFieldTagProcessor과 관련된 에러가 났다.
 >   -getter() setter() 를 추가해야 한다.
+> Html을 제공하는 Controller에서 새로운 student 객체를 Model에 추가시켜 view를 구성해야 한다.
+```
+    @RequestMapping(value = "/addStudentPage", method = RequestMethod.GET)
+    public String addStudentPage(Model model){
+        model.addAttribute("student", new Student);
+        return "addStudent.html";
+    }
+```
+
 
 ### 유효성 검사  
 ```html
