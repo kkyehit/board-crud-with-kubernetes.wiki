@@ -125,6 +125,9 @@ public class StudentController {
 ```  
 > @ModelAttribute은 form field와 object를 바인드한다.
 
+> SpringInputGeneralFieldTagProcessor과 관련된 에러가 났다.
+>   -getter() setter() 를 추가해야 한다.
+
 ### 유효성 검사  
 ```html
 <ul>
