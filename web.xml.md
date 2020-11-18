@@ -1,4 +1,4 @@
-
+[spring기반 web.xml 설정](https://seongilman.tistory.com/16)  
 [초기설정 - 설정 파일 정리, web.xml](https://yeahajeong.tistory.com/48)  
 [web.xml의 이해](http://wiki.gurubee.net/pages/viewpage.action?pageId=26740333)  
 [[web] web.xml 설정 내용, 역할](https://gmlwjd9405.github.io/2018/10/29/web-application-structure.html)  
