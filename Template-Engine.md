@@ -22,8 +22,13 @@
 #### Web Template Engine  
   - View Code(html)과 Data Logic Code을 분리해 주는 기능을 하며 이를 결합하여 Result Page를 만든다.
 
+#### Natural Template
+  - 최종 결과 만큼 유효한 문서가 될 수 있는 template, engine의 문법은 문서의 구조를 깨뜨리지 않는다.
+  - thymeleaf는 Natural Template engine이다.
+
   
 [[Template Engine] 템플릿 엔진(Template Engine)이란](https://gmlwjd9405.github.io/2018/12/21/template-engine.html)  
 [웹 템플릿 엔진이란](https://nesoy.github.io/articles/2017-03/web-template)  
 [nodejs의 template engine](https://m.blog.naver.com/on21life/221640988090)
 [템플릿 엔진이란?](https://insight-bgh.tistory.com/252)
+[Spring I/O 2012: Natural Templating in Spring MVC with Thymeleaf](https://www.slideshare.net/thymeleaf/spring-io-2012-natural-templating-in-spring-mvc-with-thymeleaf)
