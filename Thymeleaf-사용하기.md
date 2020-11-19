@@ -177,4 +177,5 @@ public class StudentController {
 [Thymeleaf 사용 소감](https://blog.outsider.ne.kr/969)  
 [Introduction to Using Thymeleaf in Spring](https://www.baeldung.com/thymeleaf-in-spring-mvc)
 [Massage Source](https://victorydntmd.tistory.com/340)
-[thymeleaf 사용법 정리 - 1 ](https://cyberx.tistory.com/132)
+[thymeleaf 사용법 정리 - 1 ](https://cyberx.tistory.com/132)  
+[thymeleaf doc](https://www.thymeleaf.org/doc/tutorials/3.0/usingthymeleaf.html#introducing-thymeleaf)  
