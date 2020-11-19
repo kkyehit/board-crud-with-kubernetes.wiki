@@ -59,7 +59,7 @@ public class BoardApplication extends SpringBootServletInitializer {
 >   - 대표적으로 `서블릿 애플리케이션 컨텍스트(DispatcherServlet)`를 `web.xml`에 등록 하는 것이 있다.   
 >
 > `WebApplicationInitializer 인터페이스`는 `Spring Framework`에서 제공하는 `web.xml`에 작성하는 것을 대체하는 방법으로 `Servlet 3.0` 이상 환경에서 `web.xml`를 대신하여 `ServletContext`를 프로그래밍적으로 다룰 수 있다.
-> (link)[#"Ease of configuration"]
+> [쉬운구성](#쉬운구성(Ease of configuration))
 
 ### Tomcat 명령어
 
@@ -117,7 +117,7 @@ set "MYSQL_USER=<MySql user>"
         ...
       </Host>
       ```
-### [Ease of configuration](https://www.infoworld.com/article/2077995/java-concurrency-asynchronous-processing-support-in-servlet-3-0.html?page=2)
+### [쉬운구성(Ease of configuration)](https://www.infoworld.com/article/2077995/java-concurrency-asynchronous-processing-support-in-servlet-3-0.html?page=2)
 With Servlet 3.0, you now have three options for configuring a Java Web application: annotations, the API, and XML. Annotations, introduced in Java 5, are widely accepted as a metadata facility at the Java source-code level. With annotations, the need for XML configuration is drastically lowered. The new specification introduces several handy annotations. The @WebServlet, @ServletFilter, and @WebServletContextListener annotations are equivalent to their corresponding tags in the web.xml deployment descriptor file.
 
 Complementary techniques
