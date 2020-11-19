@@ -49,8 +49,8 @@
 >  - service-context.xml: Service 관련
 >  - dao-context.xml: Dao 관련
 >  - applicationContext.xml: DataSource 관련, properties 등록, SessionFactory, TransactionManager 등
-> 
 >  - security-context.xml: Security 관련, BCryptPasswordEncoder 등  
+>
 > DispatcherServlet에 의해 생성된 Bean은 ContextLoaderListener에 의해 생성된 Bean을 참조할 수 있다.
 > <listener> 는 Application Listener Bean을 가리키기 위한 부분이며 해당 Bean은 Web Application에 등록이 되어 있어야 한다.
 > <context-param>은 servlet context의 parameter를 선언해 주는 부분으로 web.xml의 전역 변수 역할을 한다고 볼 수 있다. (<init-param>은 지역변수 역할)
@@ -83,15 +83,18 @@
 ```XML
 <!-- Annotation 활성화 -->
 <mvc:annotation-driven />
+
 <!-- Component Package 지정 -->
 <!-- 설정된 Package를 스캔하며 Annotation을 확인하고 bean을 생성해 Container에 담아둔다. -->
 <context:component-scan base-package="controller"/>
 <context:component-scan base-package="service"/>
 <context:component-scan base-package="dao"/>
+
 <!-- 정적인 data의 위치를 매핑한다. -->
 <!-- controller의 처리 없이 바로 접근할 수 있도록 한다. -->
 <mvc:resources mapping="/static/**" location="/static/" />
 <mvc:resources mapping="/resources/**" location="/resources/" />
+
 <!-- view resolver 설정 -->
 <bean class="org.springframework.web.servlet.view.InternalResourceViewResolver">
   <property name="prefix" value="/WEB-INF/views/"/>
