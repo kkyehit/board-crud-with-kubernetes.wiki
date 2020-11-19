@@ -42,14 +42,14 @@
 		/WEB-INF/security-context.xml
 	</param-value>
 </context-param>
-```
+```   
 > contextConfigLocation 초기화 파라미터에 설정 파일 목록을 지정한다.
 > ContextLoaderListener는 서블릿에서 제공하는 ServletContextListener를 확장하여 만든 것으로 웹 어플리케이션이 서블릿 컨테이너에 로딩될 때 실행된다. ContextLoaderListener는 웹 어플리케이션이 로딩될 때 WebApplicationContext를 만드는 역할을 한다. 이렇게 생성된 WebApplicationContext는 ContextConfigLocation에 설정한 bean 설정 파일을 사용해서 웹 어플리케이션에서 사용할 객체를 관리해주는 역할을 한다. 즉, ContextLoaderListener는 서버가 기동 되면 context config를 읽어 빈 구성 등의 초기 작업을 수행하는 역할을 한다.
 > 각 Bean에 대한 설정 파일을 따로 생성한다.
 >  - service-context.xml: Service 관련
 >  - dao-context.xml: Dao 관련
 >  - applicationContext.xml: DataSource 관련, properties 등록, SessionFactory, TransactionManager 등
->  - security-context.xml: Security 관련, BCryptPasswordEncoder 등  
+>  - security-context.xml: Security 관련, BCryptPasswordEncoder 등   
 > DispatcherServlet에 의해 생성된 Bean은 ContextLoaderListener에 의해 생성된 Bean을 참조할 수 있다.
 > <listener> 는 Application Listener Bean을 가리키기 위한 부분이며 해당 Bean은 Web Application에 등록이 되어 있어야 한다.
 > <context-param>은 servlet context의 parameter를 선언해 주는 부분으로 web.xml의 전역 변수 역할을 한다고 볼 수 있다. (<init-param>은 지역변수 역할) 
