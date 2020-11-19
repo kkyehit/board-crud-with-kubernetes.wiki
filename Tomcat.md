@@ -59,6 +59,7 @@ public class BoardApplication extends SpringBootServletInitializer {
 >   - 대표적으로 `서블릿 애플리케이션 컨텍스트(DispatcherServlet)`를 `web.xml`에 등록 하는 것이 있다.   
 >
 > `WebApplicationInitializer 인터페이스`는 `Spring Framework`에서 제공하는 `web.xml`에 작성하는 것을 대체하는 방법으로 `Servlet 3.0` 이상 환경에서 `web.xml`를 대신하여 `ServletContext`를 프로그래밍적으로 다룰 수 있다.
+> [link](#"Ease of configuration")
 
 ### Tomcat 명령어
 
@@ -116,6 +117,13 @@ set "MYSQL_USER=<MySql user>"
         ...
       </Host>
       ```
+### [Ease of configuration](https://www.infoworld.com/article/2077995/java-concurrency-asynchronous-processing-support-in-servlet-3-0.html?page=2)
+With Servlet 3.0, you now have three options for configuring a Java Web application: annotations, the API, and XML. Annotations, introduced in Java 5, are widely accepted as a metadata facility at the Java source-code level. With annotations, the need for XML configuration is drastically lowered. The new specification introduces several handy annotations. The @WebServlet, @ServletFilter, and @WebServletContextListener annotations are equivalent to their corresponding tags in the web.xml deployment descriptor file.
+
+Complementary techniques
+A general rule that applies to various Java technologies is that configurations set programmatically take precedence over values in XML, and that XML always overrides annotations. I think of XML and annotations as complementary techniques. For relatively static settings closely related to specific Java classes, methods, properties, I would use source-level annotations. I prefer to use XML for more volatile, global settings not tied to Java source code to avoid recompilation on changes, or when I don't have access to the Java source code (because classes are wrapped in a JAR file), or when I need to override the settings defined in annotations.
+
+At the same time, the specification augments the ServletContext class with a few methods -- ServletContext.addServletMapping(...) and ServletContext.addFilter(...), for example -- that allow you to alter configurations programmatically. The availability of annotations and these new methods as configuration options means a web.xml file is no longer required in a Java Web archive (WAR) file.
 
 
 ***
