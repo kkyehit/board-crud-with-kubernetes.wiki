@@ -49,6 +49,7 @@
 >  - service-context.xml: Service 관련
 >  - dao-context.xml: Dao 관련
 >  - applicationContext.xml: DataSource 관련, properties 등록, SessionFactory, TransactionManager 등
+> 
 >  - security-context.xml: Security 관련, BCryptPasswordEncoder 등  
 > DispatcherServlet에 의해 생성된 Bean은 ContextLoaderListener에 의해 생성된 Bean을 참조할 수 있다.
 > <listener> 는 Application Listener Bean을 가리키기 위한 부분이며 해당 Bean은 Web Application에 등록이 되어 있어야 한다.
@@ -73,7 +74,7 @@
   <servlet-name>dispatcher</servlet-name>
   <url-pattern>*.do</url-pattern>
 </servlet-mapping>
-```  c
+```  
 > Dispatcher Servlet은 Spring Container를 생성한다. (Spring Container는 Controller의 life cycle을 관리한다.) 또한 클라이언트의 요청을 처음으로 받고 요청을 controller에게 보내는 역할을 한다. 
 > <servlet>은 servlet을 선언할 때 사용하는 요소로 선언에 필요한 정보를 담고 있다. spring에서는 보통 DispatcherServlet을 선언할 때 자주 볼 수 있다.
 > <init-param>부분은 생략할 수 있다.
